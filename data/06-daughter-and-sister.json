@@ -1,0 +1,26 @@
+{
+  "Name": "6. Daughter and sister",
+  "Description": "Includes a will larger than one third, which gets limited.",
+  "Family": {
+    "DeceasedGender": "Male",
+    "HusbandAlive": false,
+    "Wives": 0,
+    "Sons": 0,
+    "Daughters": 1,
+    "FatherAlive": false,
+    "MotherAlive": false,
+    "FullBrothers": 0,
+    "FullSisters": 1,
+    "PredeceasedChildren": [],
+    "HalfSiblingsAlive": false,
+    "GrandparentAlive": false,
+    "OtherPaternalRelativesAlive": false
+  },
+  "Estate": {
+    "Assets": 900000,
+    "FuneralExpenses": 0,
+    "Debts": 0,
+    "Bequest": 600000,
+    "HeirsApproveExcessBequest": false
+  }
+}

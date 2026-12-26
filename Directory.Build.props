@@ -1,0 +1,9 @@
+<Project>
+  <PropertyGroup>
+    <!-- To build with .NET 10, change this one line to net10.0 -->
+    <WirasatFramework>net8.0</WirasatFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+</Project>

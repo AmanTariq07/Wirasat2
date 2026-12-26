@@ -1,0 +1,26 @@
+{
+  "Name": "1. A typical family",
+  "Description": "Wife, mother, one son and two daughters.",
+  "Family": {
+    "DeceasedGender": "Male",
+    "HusbandAlive": false,
+    "Wives": 1,
+    "Sons": 1,
+    "Daughters": 2,
+    "FatherAlive": false,
+    "MotherAlive": true,
+    "FullBrothers": 0,
+    "FullSisters": 0,
+    "PredeceasedChildren": [],
+    "HalfSiblingsAlive": false,
+    "GrandparentAlive": false,
+    "OtherPaternalRelativesAlive": false
+  },
+  "Estate": {
+    "Assets": 2500000,
+    "FuneralExpenses": 50000,
+    "Debts": 50000,
+    "Bequest": 0,
+    "HeirsApproveExcessBequest": false
+  }
+}

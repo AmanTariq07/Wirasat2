@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wirasat.App", "src\Wirasat.App\Wirasat.App.csproj", "{9A293847-2DF4-59B0-A66F-17C2C1421097}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wirasat.Core", "src\Wirasat.Core\Wirasat.Core.csproj", "{C8F9FB1F-1AB7-5386-B226-32A1BB5FE64E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wirasat.Tests", "tests\Wirasat.Tests\Wirasat.Tests.csproj", "{D447529B-C62A-58EB-8F6E-D66ED3666438}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9A293847-2DF4-59B0-A66F-17C2C1421097}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A293847-2DF4-59B0-A66F-17C2C1421097}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A293847-2DF4-59B0-A66F-17C2C1421097}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A293847-2DF4-59B0-A66F-17C2C1421097}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C8F9FB1F-1AB7-5386-B226-32A1BB5FE64E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8F9FB1F-1AB7-5386-B226-32A1BB5FE64E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8F9FB1F-1AB7-5386-B226-32A1BB5FE64E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8F9FB1F-1AB7-5386-B226-32A1BB5FE64E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D447529B-C62A-58EB-8F6E-D66ED3666438}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D447529B-C62A-58EB-8F6E-D66ED3666438}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D447529B-C62A-58EB-8F6E-D66ED3666438}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D447529B-C62A-58EB-8F6E-D66ED3666438}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,26 @@
+{
+  "Name": "4. Surplus returned (radd)",
+  "Description": "Wife, mother and one daughter, with no residuary heir.",
+  "Family": {
+    "DeceasedGender": "Male",
+    "HusbandAlive": false,
+    "Wives": 1,
+    "Sons": 0,
+    "Daughters": 1,
+    "FatherAlive": false,
+    "MotherAlive": true,
+    "FullBrothers": 0,
+    "FullSisters": 0,
+    "PredeceasedChildren": [],
+    "HalfSiblingsAlive": false,
+    "GrandparentAlive": false,
+    "OtherPaternalRelativesAlive": false
+  },
+  "Estate": {
+    "Assets": 3200000,
+    "FuneralExpenses": 0,
+    "Debts": 0,
+    "Bequest": 0,
+    "HeirsApproveExcessBequest": false
+  }
+}

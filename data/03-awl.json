@@ -1,0 +1,26 @@
+{
+  "Name": "3. Shares exceed the estate ('awl)",
+  "Description": "A woman leaves a husband and two full sisters.",
+  "Family": {
+    "DeceasedGender": "Female",
+    "HusbandAlive": true,
+    "Wives": 0,
+    "Sons": 0,
+    "Daughters": 0,
+    "FatherAlive": false,
+    "MotherAlive": false,
+    "FullBrothers": 0,
+    "FullSisters": 2,
+    "PredeceasedChildren": [],
+    "HalfSiblingsAlive": false,
+    "GrandparentAlive": false,
+    "OtherPaternalRelativesAlive": false
+  },
+  "Estate": {
+    "Assets": 700000,
+    "FuneralExpenses": 0,
+    "Debts": 0,
+    "Bequest": 0,
+    "HeirsApproveExcessBequest": false
+  }
+}

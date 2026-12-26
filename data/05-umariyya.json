@@ -1,0 +1,26 @@
+{
+  "Name": "5. Spouse with both parents",
+  "Description": "The mother takes a third of what is left after the husband.",
+  "Family": {
+    "DeceasedGender": "Female",
+    "HusbandAlive": true,
+    "Wives": 0,
+    "Sons": 0,
+    "Daughters": 0,
+    "FatherAlive": true,
+    "MotherAlive": true,
+    "FullBrothers": 0,
+    "FullSisters": 0,
+    "PredeceasedChildren": [],
+    "HalfSiblingsAlive": false,
+    "GrandparentAlive": false,
+    "OtherPaternalRelativesAlive": false
+  },
+  "Estate": {
+    "Assets": 600000,
+    "FuneralExpenses": 0,
+    "Debts": 0,
+    "Bequest": 0,
+    "HeirsApproveExcessBequest": false
+  }
+}
